@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Veranstaltungen | Mayelis Guyat</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/">MAYELIS GUYAT</a>
+
+    <nav aria-label="Hauptnavigation">
+      <a href="/">HOME</a>
+      <a href="/uber-mich">ÜBER MICH</a>
+      <a href="/video">VIDEO</a>
+      <a href="/kontakt">KONTAKT</a>
+      <a class="active" href="/shows">SHOWS</a>
+    </nav>
+  </header>
+
+  <main class="events-page" id="veranstaltungen">
+    <header class="page-intro">
+      <p class="eyebrow">LIVE 2026</p>
+      <h1>Veranstaltungen</h1>
+      <p class="intro">
+        Erlebe Mayelis Guyat mit lateinamerikanischen und karibischen
+        Rhythmen, voller Lebensfreude und musikalischer Energie.
+      </p>
+    </header>
+
+    <section class="events-list" aria-label="Kommende Veranstaltungen">
+      <h2>Kommende Events</h2>
+      <div id="events"></div>
+    </section>
+  </main>
+
+  <footer>
+    <a href="https://www.facebook.com/mayelis.guyat">Facebook</a>
+    <a href="https://www.instagram.com/mayelisguyat/">Instagram</a>
+  </footer>
+
+  <script>
+    const events = [
+      ["06. Sep 2026", "18:00 Uhr", "Mayelis Guyat & Mi Solar", "Englischer Garten, Berlin"],
+      ["13. Sep 2026", "18:30 Uhr", "Fiesta Cubana mit Mayelis Guyat", "Kreuzberg, Berlin"],
+      ["20. Sep 2026", "19:00 Uhr", "Mayelis y sus Chicos", "Yorckschlösschen, Berlin"],
+      ["27. Sep 2026", "18:00 Uhr", "Conexion de Cerca feat. Mayelis Guyat", "Kühlungsborn"],
+      ["04. Okt 2026", "18:30 Uhr", "Salsa & Son mit Mayelis Guyat", "Berlin"],
+      ["11. Okt 2026", "19:00 Uhr", "Mayelis Guyat Live", "Zig Zag Jazz Club, Berlin"],
+      ["18. Okt 2026", "18:00 Uhr", "Duo Bicicleta feat. Mayelis Guyat", "Berlin"],
+      ["25. Okt 2026", "19:00 Uhr", "Noche Latina mit Mayelis Guyat", "Pfefferberg, Berlin"],
+      ["01. Nov 2026", "18:00 Uhr", "Mayelis Guyat & Mi Solar", "Kreuzberg, Berlin"],
+      ["08. Nov 2026", "18:30 Uhr", "Cuba en Berlín", "Berlin"],
+      ["15. Nov 2026", "19:00 Uhr", "Mayelis y sus Chicos", "Yorckschlösschen, Berlin"],
+      ["22. Nov 2026", "18:00 Uhr", "Latin Jazz Evening", "Berlin"],
+      ["29. Nov 2026", "18:30 Uhr", "Conexion de Cerca feat. Mayelis Guyat", "Berlin"],
+      ["06. Dez 2026", "19:00 Uhr", "Navidad Tropical", "Fürstenwalde"],
+      ["13. Dez 2026", "18:00 Uhr", "Fiesta Cubana", "Berlin"],
+      ["20. Dez 2026", "18:30 Uhr", "Mayelis Guyat Christmas Special", "Berlin"],
+      ["27. Dez 2026", "19:00 Uhr", "Jahresausklang mit Mayelis Guyat", "Berlin"]
+    ];
+
+    const eventsContainer = document.querySelector("#events");
+
+    eventsContainer.innerHTML = events.map(
+      ([date, time, title, location]) => `
+        <article class="event">
+          <time class="event-date" datetime="2026">
+            <span>${date}</span>
+            <small>${time}</small>
+          </time>
+          <div class="event-details">
+            <h3>${title}</h3>
+            <p>${location}</p>
+          </div>
+        </article>
+      `
+    ).join("");
+  </script>
+</body>
+</html>
